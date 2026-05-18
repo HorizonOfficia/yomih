@@ -6,7 +6,7 @@ import threading
 from http.server import SimpleHTTPRequestHandler, HTTPServer
 
 # Configuration
-PORT = 8000
+PORT = int(os.environ.get("PORT", 8000))
 BIND_ADDRESS = "0.0.0.0"
 
 def get_local_ip():
